@@ -1,0 +1,33 @@
+{
+  "name": "financial-analytics-frontend",
+  "version": "1.0.0",
+  "description": "Professional stock analytics platform - Vue 3 frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "pinia": "^2.1.4",
+    "axios": "^1.4.0",
+    "echarts": "^5.4.3",
+    "lightweight-charts": "^4.0.0",
+    "date-fns": "^2.30.0",
+    "numeral": "^2.0.6",
+    "element-plus": "^2.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.3.9",
+    "@vue/test-utils": "^2.4.1",
+    "vitest": "^0.34.1",
+    "eslint": "^8.43.0",
+    "eslint-plugin-vue": "^9.14.1",
+    "sass": "^1.63.6"
+  }
+}
